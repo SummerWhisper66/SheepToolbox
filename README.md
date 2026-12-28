@@ -168,3 +168,7 @@ python -m venv .conda
 | [Word_To_Word_Application/.augment/rules/](Word_To_Word_Application/.augment/rules/) | Word 合并的场景匹配/插入策略规则 |
 | [.claude/skills/verify-yangyang-box/SKILL.md](.claude/skills/verify-yangyang-box/SKILL.md) | 启动器离屏验证技能（doctor / drive 四个 feature，证据输出到 .verify-evidence/） |
 | [CLAUDE.md](CLAUDE.md) ＋ [.ai/rules/](.ai/rules/) | AI 协作规则与项目事实卡（规则唯一来源） |
+
+## 许可证
+
+本项目（含启动器与全部子应用）采用 [MIT License](LICENSE)，详见根目录 [LICENSE](LICENSE) 文件。

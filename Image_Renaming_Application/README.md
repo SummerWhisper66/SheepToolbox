@@ -185,7 +185,7 @@ image-renaming-application/
 
 ## 许可证
 
-本项目采用开源许可证，具体条款请参考项目根目录下的LICENSE文件。
+本项目采用 MIT 许可证，具体条款请参考项目根目录下的 [LICENSE](../LICENSE) 文件。
 
 ## 技术支持
 

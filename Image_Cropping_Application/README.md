@@ -167,7 +167,7 @@ python ImageCroppingApplication.py
 - **版本**: v1.2.2
 - **作者**: MiemieY
 - **更新日期**: 2025.07.01
-- **许可证**: MIT License
+- **许可证**: MIT License（详见根目录 [LICENSE](../LICENSE)）
 
 ## 更新历史
 
